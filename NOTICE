@@ -1,0 +1,59 @@
+Seam Gateway: third-party software distributed from this repository
+===================================================================
+
+The release assets of this repository are third-party programs, unmodified
+from their upstream source, plus one program of Seam's own. Each release's
+notes give the sha256 of every file. The index and core manifest that point
+to them are signed with release.pub.
+
+
+Bridges (built by Seam from upstream source)
+--------------------------------------------
+
+These are built by Seam's bridge pipeline from the exact upstream commits
+below, without changes, two builds per architecture with byte-identical
+results. They are licensed under the GNU Affero General Public License,
+version 3 (AGPL-3.0). As required by section 6 of that licence, the
+corresponding source is offered here, at no charge, from the same place
+as the binaries:
+
+mautrix-whatsapp v0.2611.0 (release bridge-whatsapp-v0.2611.0)
+  Licence: AGPL-3.0, https://github.com/mautrix/whatsapp/blob/64e67416013b475d29e80e0a736d2b9afeb6e8cc/LICENSE
+  Source:  https://github.com/mautrix/whatsapp/tree/64e67416013b475d29e80e0a736d2b9afeb6e8cc
+  Archive: https://github.com/mautrix/whatsapp/archive/64e67416013b475d29e80e0a736d2b9afeb6e8cc.tar.gz
+  Go modules: as pinned by that commit's go.mod and go.sum (proxy.golang.org).
+
+mautrix-signal v0.2611.0 (release bridge-signal-v0.2611.0)
+  Licence: AGPL-3.0, https://github.com/mautrix/signal/blob/77aef41f75c98fc67e8d0d65e5d11797944ed005/LICENSE
+  Source:  https://github.com/mautrix/signal/tree/77aef41f75c98fc67e8d0d65e5d11797944ed005
+  Archive: https://github.com/mautrix/signal/archive/77aef41f75c98fc67e8d0d65e5d11797944ed005.tar.gz
+  Statically links libsignal (AGPL-3.0), built from the submodule commit
+  that tree pins:
+           https://github.com/signalapp/libsignal/tree/904c8dc8216073b078a5f2f5090e3da8382e6a92
+           https://github.com/signalapp/libsignal/archive/904c8dc8216073b078a5f2f5090e3da8382e6a92.tar.gz
+  Go modules and Rust crates: as pinned by go.sum and libsignal's Cargo.lock.
+
+Build: golang:1.27.4-alpine pinned by digest, cgo with static linking
+against musl (MIT), -tags goolm, -trimpath. Each release's notes and Seam's
+review record name the builder image digest and package versions.
+
+Copies of the source archives above are also attached to each bridge
+release in this repository (source-*.tar.gz), next to the binaries.
+
+
+Core binaries
+-------------
+
+Continuwuity v26.11.1 (release core-continuwuity-v26.11.1)
+  Upstream release binaries conduwuit-linux-static-amd64 and -arm64, unmodified.
+  Licence: Apache-2.0 (LICENSE-continuwuity in the release).
+  Source:  https://forgejo.ellis.link/continuwuation/continuwuity/src/commit/689e7a80f8507657bd482e3b3fd4ece96907fe21
+
+tailscaled v1.106.4 (release core-tailscaled-v1.106.4)
+  From the upstream static tarballs at pkgs.tailscale.com, unmodified.
+  Licence: BSD-3-Clause (LICENSE-tailscale in the release).
+  Source:  https://github.com/tailscale/tailscale/tree/v1.106.4
+
+seam-tunneld 0.1.0 (release core-tunneld-v0.1.0)
+  Seam's own tunnel daemon. Copyright 312.dev. Licensed under the Functional
+  Source License, Version 1.1, ALv2 Future License (FSL-1.1-ALv2).
