@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "kind": "core",
+ "seq": 1,
+ "expires": "2027-01-10T20:40:24Z",
+ "components": {
+  "continuwuity": {
+   "version": "26.11.1",
+   "artifacts": {
+    "amd64": {
+     "url": "https://github.com/312-dev/seam-bridges-index/releases/download/core-continuwuity-v26.11.1/continuwuity-amd64",
+     "sha256": "110ecd97fc5430a234d99cfb706b18aa3d0468a4f38f44aa85716a3372de0cdc",
+     "size": 117076176
+    },
+    "arm64": {
+     "url": "https://github.com/312-dev/seam-bridges-index/releases/download/core-continuwuity-v26.11.1/continuwuity-arm64",
+     "sha256": "1f2180cde998b5413bc645056935dcc1f15b21ee79a645b3c3ac124edb05e8c8",
+     "size": 99655936
+    }
+   }
+  },
+  "tailscaled": {
+   "version": "1.106.4",
+   "artifacts": {
+    "amd64": {
+     "url": "https://github.com/312-dev/seam-bridges-index/releases/download/core-tailscaled-v1.106.4/tailscaled-amd64",
+     "sha256": "cd3b87de81ef21bc312c0ea16339264593e1f6671df45ddd0e31b82d6c54d6b0",
+     "size": 44557429
+    },
+    "arm64": {
+     "url": "https://github.com/312-dev/seam-bridges-index/releases/download/core-tailscaled-v1.106.4/tailscaled-arm64",
+     "sha256": "809ee38942ec903502357dc664d34c62258c5589456cbb939aa715b0a08203c3",
+     "size": 41497793
+    }
+   }
+  },
+  "tunneld": {
+   "version": "0.1.0",
+   "artifacts": {
+    "amd64": {
+     "url": "https://github.com/312-dev/seam-bridges-index/releases/download/core-tunneld-v0.1.0/tunneld-amd64",
+     "sha256": "cef7c232d4c65c8dbd5d4114858582103f648d17bf6184be4c8d68205effce9c",
+     "size": 7585916
+    },
+    "arm64": {
+     "url": "https://github.com/312-dev/seam-bridges-index/releases/download/core-tunneld-v0.1.0/tunneld-arm64",
+     "sha256": "d26714e1e3442bd380031e5733025fb84e60dea01aa25f3963b0d14df4a0acdc",
+     "size": 6946940
+    }
+   }
+  }
+ },
+ "image": {
+  "version": "sha-110efbcf2b87",
+  "ref": "ghcr.io/312-dev/seam-server@sha256:c49b8e1cb2aaf8115484d858866933611613c8aa8859125dfd2dbbd454d3ffdf"
+ }
+}
