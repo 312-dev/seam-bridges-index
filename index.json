@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "kind": "bridge-index",
-  "seq": 4,
-  "expires": "2027-01-10T20:32:44Z",
-  "generated_at": "2026-12-11T20:32:44Z",
+  "seq": 5,
+  "expires": "2027-01-11T19:17:13Z",
+  "generated_at": "2026-12-12T19:17:13Z",
   "entries": [
     {
       "manifest": {
@@ -17,13 +17,13 @@
           "version": "v0.2611.0",
           "assets": {
             "linux/amd64": {
-              "url": "https://github.com/mautrix/gmessages/releases/download/v0.2611.0/mautrix-gmessages-amd64",
-              "sha256": "db414c88599ec16c8d63cc8e13a178c204feef7b0fbdd941d8527a6923d3143e",
+              "url": "https://github.com/312-dev/seam-bridges-index/releases/download/bridge-gmessages-v0.2611.0/mautrix-gmessages-amd64",
+              "sha256": "4db500b98d33bd659bde32c6ba43c3c890d5064ea95df314d4501adecea2f964",
               "kind": "binary"
             },
             "linux/arm64": {
-              "url": "https://github.com/mautrix/gmessages/releases/download/v0.2611.0/mautrix-gmessages-arm64",
-              "sha256": "fa04bcc5bf772123c8fa9a3f533e26c268b7fa515c68e7630a7c71065dd4e2a2",
+              "url": "https://github.com/312-dev/seam-bridges-index/releases/download/bridge-gmessages-v0.2611.0/mautrix-gmessages-arm64",
+              "sha256": "39bcd109fd0edce8490870471c16d043736d85fb41f70f1487902d840239ddd1",
               "kind": "binary"
             }
           }
@@ -123,17 +123,17 @@
         "passed": true,
         "version": "v0.2611.0",
         "asset_sha256": [
-          "db414c88599ec16c8d63cc8e13a178c204feef7b0fbdd941d8527a6923d3143e",
-          "fa04bcc5bf772123c8fa9a3f533e26c268b7fa515c68e7630a7c71065dd4e2a2"
+          "4db500b98d33bd659bde32c6ba43c3c890d5064ea95df314d4501adecea2f964",
+          "39bcd109fd0edce8490870471c16d043736d85fb41f70f1487902d840239ddd1"
         ],
-        "verdict_sha256": "05fb2c03e6de04847d1e6ff1ca3b72f31fc83614c8033c38c5f712cee0c0648c",
-        "harness": "bridges-verify/1 d06b8d4",
-        "tested_at": "2026-12-11T03:27:45+00:00",
+        "verdict_sha256": "fe1a825bc397f6e811b529415c9bb419c4d3cb2ed3f8196e6343ce20278b5171",
+        "harness": "bridges-verify/1 368192c",
+        "tested_at": "2026-12-12T19:10:16+00:00",
         "arch": [
           "amd64",
           "arm64"
         ],
-        "peak_rss_mib": 44.6
+        "peak_rss_mib": 44.3
       }
     },
     {
