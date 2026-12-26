@@ -1,8 +1,8 @@
 {
  "schema": 1,
  "kind": "core",
- "seq": 7,
- "expires": "2027-01-24T13:01:47Z",
+ "seq": 8,
+ "expires": "2027-01-25T20:10:23Z",
  "components": {
   "continuwuity": {
    "version": "26.11.1",
@@ -51,7 +51,7 @@
   }
  },
  "image": {
-  "version": "v0.1.5",
-  "ref": "ghcr.io/312-dev/seam-server@sha256:168c5de12ab81e1160e1814b3e1bda5f05d883adece7f84590d404e572f0a9ff"
+  "version": "v0.1.6",
+  "ref": "ghcr.io/312-dev/seam-server@sha256:7a29458359ef3efa912288413c24a0199a09ba5dc17ce4ec69720715ce0ce70f"
  }
 }
